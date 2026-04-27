@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# business knowledge base (local-only, may contain client-sensitive info)
+.business/
+
 # vercel
 .vercel
 
